@@ -1,0 +1,103 @@
+# ==============================================================================
+# SECURITY & SENSITIVE DATA
+# ==============================================================================
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.secret
+*.token
+credentials.json
+config.json
+
+# ==============================================================================
+# PYTHON SPECIFIC EXCLUSIONS
+# ==============================================================================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller (if you bundle into .exe)
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit testing / coverage reports
+htmlcov/
+.toml
+.cache
+.pytest_cache/
+.testmondata
+.coverage
+.coverage.*
+.nosexy
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+
+# Documentation
+docs/_build/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# ==============================================================================
+# VIRTUAL ENVIRONMENTS
+# ==============================================================================
+venv/
+.venv/
+env/
+.env/
+ENV/
+env.bak/
+venv.bak/
+Pipfile.lock
+poetry.lock
+
+# ==============================================================================
+# COMMON LOCAL DATABASES
+# ==============================================================================
+*.db
+*.sqlite3
+
+# ==============================================================================
+# OPERATING SYSTEM & EDITOR FILES
+# ==============================================================================
+# macOS / Windows
+.DS_Store
+Thumbs.db
+
+# VS Code / IntelliJ / PyCharm
+.vscode/
+.idea/
+*.iml
+*.log
